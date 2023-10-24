@@ -309,4 +309,11 @@ generateTable()
 
 ## SVG
 Friday we got introduced to writing SVG. We had to recreate a emoji with SVG. I got the mouse emoji. After finishing i decided to animate the mouse emoji as wel. Animation is made purely with SVG.
-![mouse](https://github.com/yelunl/tech-track-23-24/assets/112821013/705e4e4c-8b2a-42e2-b6ed-4269af57b968)
+
+![mouse](https://github.com/yelunl/tech-track-23-24/assets/112821013/f8e01e17-1132-4128-9f08-72c20534f712)
+
+<iframe height="300" style="width: 100%;" scrolling="no" title="Mouse SVG animation" src="https://codepen.io/yel_un/embed/rNPabYo?default-tab=html%2Cresult" frameborder="no" loading="lazy" allowtransparency="true" allowfullscreen="true">
+  See the Pen <a href="https://codepen.io/yel_un/pen/rNPabYo">
+  Mouse SVG animation</a> by Yeliz (<a href="https://codepen.io/yel_un">@yel_un</a>)
+  on <a href="https://codepen.io">CodePen</a>.
+</iframe>
