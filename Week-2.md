@@ -19,3 +19,58 @@ I think i can make some great visualisations about the distances for each voorzi
 <img src="https://github.com/yelunl/tech-track-23-24/assets/112821013/6e959fb9-c8a8-4237-b7f0-227741e3c5d5" width="700px" />
 
 Looking at these inspirations, i want to try to make it interactive. Animate lines, let data show through animations etc. It makes the visualisation nicer to look at.
+
+## Svelte framework
+This week I installed Svelte framework. I learned about how this framework works and about how it mostly works with components. It's a very interesting framework and still need to get used to it. To practise with Svelte a bit more I made a little counter:
+
+``` Javascript
+// path: src/components/Counter.svelte
+
+<script>
+    let counter = 0;
+
+    const addCount = () => {
+        return counter += 1;
+    }
+
+    const decreaseCount = () => {
+        return counter -= 1;
+    }
+
+    console.log(counter);
+    
+
+
+</script>
+
+<main>
+    <h1>My counter</h1>
+    <button on:click={decreaseCount}>Decrease number</button>
+    <button on:click={addCount}>Add number</button>
+    <p>{counter}</p>
+</main>
+
+<style></style>
+```
+
+
+``` Javascript
+// path: src/routes/+page.svelte
+
+<script>
+    import MonumentsList from "../components/MonumentsList.svelte";
+    import Counter from "../components/Counter.svelte";
+</script>
+
+<main>
+<h1>Welcome to SvelteKit</h1>
+<p>Visit <a href="https://kit.svelte.dev">kit.svelte.dev</a> to read the documentation</p>
+
+<MonumentsList></MonumentsList>
+<Counter></Counter>
+
+</main>
+
+```
+
+<img width="314" alt="Screenshot 2023-11-02 at 17 37 50" src="https://github.com/yelunl/tech-track-23-24/assets/112821013/0d65edae-a7c1-4cd7-a9d0-0fadb354d578" width="700px">
