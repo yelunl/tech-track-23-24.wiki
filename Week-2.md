@@ -16,4 +16,6 @@ I ended up choosing nabijheid van voorzieningen.
 I think i can make some great visualisations about the distances for each voorziening in different cities.
 
 ## Some inspirations for visualisations
-<img src="https://user-images.githubusercontent.com/112821013/279981331-f959c357-7549-44da-934b-979935097d24.png" width="700px" />
+<img src="https://github.com/yelunl/tech-track-23-24/assets/112821013/6e959fb9-c8a8-4237-b7f0-227741e3c5d5" width="700px" />
+
+Looking at these inspirations, i want to try to make it interactive. Animate lines, let data show through animations etc. It makes the visualisation nicer to look at.
