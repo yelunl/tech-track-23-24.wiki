@@ -3,7 +3,7 @@
 ## Finding subject to visualize
 
 To find a subject that i can use for this project, I started brainstorming about possible subjects to visualize. 
-<img src="https://user-images.githubusercontent.com/112821013/279981331-f959c357-7549-44da-934b-979935097d24.png" width="700px" />
+<img src="https://user-images.githubusercontent.com/112821013/279981331-f959c357-7549-44da-934b-979935097d24.png" width="500px" />
 
 Then i started researching some of these subject to find a free API. Unfortunately, some API of these subjects were not free. So i started focussing on searching free API's only. I looked at websites like the [CBS](https://opendata.cbs.nl/#/CBS/nl/) and a collections of free API's on [this Github page](https://github.com/public-apis/public-apis). I found some really great ones like:
 * [Superheroes/movies/series](https://comicvine.gamespot.com/api/documentation#toc-0-28)
