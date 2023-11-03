@@ -15,6 +15,12 @@ Then i started researching some of these subject to find a free API. Unfortunate
 I ended up choosing nabijheid van voorzieningen. 
 I think i can make some great visualisations about the distances for each voorziening in different cities.
 
+Here is the idea for the concept and a few sketches of possible visualisations:
+<img src="https://github.com/yelunl/tech-track-23-24/assets/112821013/ee9e2d9f-a7e8-4632-ba71-1360822dd4d7" width="700px" />
+My first idea is to actually make both idea 1 and 2. But I feel like it might me a bit too much to use 2 different types of visualisations, so instead I want to choose between 1 and 2.
+
+During the feedback on Thursday, I think i want to choose idea 1, because getting the distance for each voorziening in every city could be more valuable to the user because then you can compare it to other cities and see what voorziening in what city is the furthest/closest.
+
 ## Some inspirations for visualisations
 <img src="https://github.com/yelunl/tech-track-23-24/assets/112821013/6e959fb9-c8a8-4237-b7f0-227741e3c5d5" width="700px" />
 
