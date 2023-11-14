@@ -169,14 +169,14 @@ To make it transition smoothly the `.transition()` is being used. Transition can
             .attr('r', d => bubbleRadius(d.amount))
             .attr('cx', d => xScale(d.amount))
 ```
-## Interactivity and transition practice
+### Interactivity and transition practice
 <a href="https://codepen.io/yel_un/pen/QWYMoVe">
 <img width="717" alt="Screenshot 2023-11-14 at 13 57 41" src="https://github.com/yelunl/tech-track-23-24/assets/112821013/6b9c9991-e5e2-4d0d-b731-4b300afb7d18">
 </a>
 
 Better to see the [codepen](https://codepen.io/yel_un/pen/QWYMoVe) to see interactions!
 
-## The code
+### The code
 ``` javascript
  // dataset
         const dataset = [
