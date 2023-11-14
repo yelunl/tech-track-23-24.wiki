@@ -126,8 +126,146 @@ For x and y axis
 		.call(xAxis)
 		.attr('transform', `translate(0,${maxHeight} )`)
 ```
+## Interactivity and transitions
+### Interactivity
+interactivity like click, hover etc. can be added to D3 visualisations. To do that we use the `.on()` function.
+The `.on()` function take in a string parameter with the name of the event and a function. The function tells what should happen when a event is triggered.
+``` javascript
+d3.selectAll('.button2')
+        .on('click', (e, d) => {
+            filterData(e.target.value)
+        })
+```
+### Transitions
+I've learned how to make transitions in D3. With transitions you can make the visualisations change more smoothly whenever the visualisation is being filtered or data being changed. Within the `.join()` there are 3 functions added. **enter**, **update**, **exit**. 
+each of these function determine what happens when data is being entered, updated and exited/removed. 
+``` javascript
+.join(
+            function(enter) {
+                return enter
+                .append('circle')
+                .style('opacity', 0)
+                
+            },
+            function(update) {
+                return update
+                .attr('opacity', 0.25)
+            }, 
+            function(exit) {
+                return exit
+                .transition()
+                .duration(1000)
+                .style('opacity', 0)
+                .remove()
+            })
+```
+
+To make it transition smoothly the `.transition()` is being used. Transition can also have other functions like `.duration()`, `.delay()`, `.ease()` etc. All `.attr()` and `.style()` after the `.transition()` will be transitioned. 
+``` javascript
+.attr('cy', 30)
+            .transition()
+            .duration(1000)
+            .style('opacity', 1)
+            .attr('r', d => bubbleRadius(d.amount))
+            .attr('cx', d => xScale(d.amount))
+```
+## Interactivity and transition practice
+<a href="https://codepen.io/yel_un/pen/QWYMoVe">
+<img width="717" alt="Screenshot 2023-11-14 at 13 57 41" src="https://github.com/yelunl/tech-track-23-24/assets/112821013/6b9c9991-e5e2-4d0d-b731-4b300afb7d18">
+</a>
+
+Better to see the [codepen](https://codepen.io/yel_un/pen/QWYMoVe) to see interactions!
+
+## The code
+``` javascript
+ // dataset
+        const dataset = [
+			{ year: 2022, amount: 15 },
+			{ year: 2022, amount: 63 },
+			{ year: 2023, amount: 72 },
+			{ year: 2023, amount: 12 },
+            { year: 2023, amount: 2 }
+		]
+
+        // xscale scaleLinear()
+        const xScale = d3.scaleLinear()
+        .domain([0, 100])
+        .range([30, 670])
+
+        // bubble radius based on value with scaleSqrt()
+        const bubbleRadius = d3.scaleSqrt()
+        .domain([0, 100])
+        .range([0, 30])
+
+        // filter data based on year
+        const filterData = (year) => {
+            let filterData;
+            year = Number(year)
+            if(year) {
+            filterData = dataset.filter(item => item.year === year)
+            } else {
+            filterData = dataset
+            }
+        
+        // draw chart
+        d3.select('#transition')
+        .selectAll('circle')
+        .data(filterData)
+        .join(
+            function(enter) {
+                return enter
+                .append('circle')
+                .style('opacity', 0)
+                
+            },
+            function(update) {
+                return update
+                .attr('opacity', 0.25)
+            }, 
+            function(exit) {
+                return exit
+                .transition()
+                .duration(1000)
+                .style('opacity', 0)
+                .remove()
+            })
+            .attr('cy', 30)
+            .transition()
+            .duration(1000)
+            .style('opacity', 1)
+            .attr('r', d => bubbleRadius(d.amount))
+            .attr('cx', d => xScale(d.amount))
+        }
+        
+        d3.selectAll('.button2')
+        .on('click', (e, d) => {
+            filterData(e.target.value)
+        })
+        
+        filterData(false);
+
+// create tooltip
+        d3.selectAll('circle')
+        .on('mouseover', (e, d) => {
+            d3.select('#info')
+            .style('opacity', 1)
+            .text(`year: ${d.year} and amount: ${d.amount}`)
+            
+        })
+        .on('mousemove', (e, d) => {
+            d3.select('#info')
+            .style('opacity', 1)
+            .style('left', `${e.pageX + 15}px`)
+            .style('top', `${e.pageY + 15}px`)
+        })
+        .on('mouseout', (e, d) => {
+            d3.select('#info')
+            .style('opacity', 0)
+        })
+```
 
 ## Sources
 * [d3indepth.com - scales](https://www.d3indepth.com/scales/)
 * [d3indepth.com - axes](https://www.d3indepth.com/axes/)
 * [youtube.com - D3.js - A Practical Introduction by academind](https://www.youtube.com/watch?v=TOJ9yjvlapY)
+* [d3indepth.com - transitions](https://www.d3indepth.com/transitions/)
