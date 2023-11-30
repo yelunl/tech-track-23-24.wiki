@@ -20,6 +20,9 @@ I cleaned up my code a little bit. Deleted old test files and many old code I co
 ## Adding a readme
 Created a readme on how to install the app.
 
+## How it went
+I'm happy with how my visualisation came out te be. It was a lot more complex than I had imagined. Mainly because of how many function i had made and when each of them has to be called. But the flowchart helped me to visualise it better. But overall it came out nice, added different ways the user can interact with the visualisation like search, filter and changing the scales. If i had a little bit more time, i think i would have added more styling to the page like animations and transitions to better tell a story. But overall i'm really happy with it.
+
 
 
 ## Sources
