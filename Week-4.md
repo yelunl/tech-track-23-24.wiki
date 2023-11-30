@@ -129,5 +129,8 @@ The code:
 The code that I made so far only shows the data from bibliotheek. Next thing I have to do is to make it more dynamic so that one can choose from a list what distance they would like to see and that everything updates automatically. 
 And of course i have to make it all nicer to look at by adding some styling. I think that would be one of the last things i will do, since making this whole visualisation work is the hardest part. But so far it's at least working.
 
+## Guest lecture
+3 people from the Rijkswaterstaat came in to give a lecture. They told us about how they make their visualisations based on data from the Rijkswaterstaat. They use a lot of 3D tools and video editing to create their visualisations. It was a interesting lecture. 
+
 ## Sources
 https://stackoverflow.com/questions/29337042/how-to-position-circles-points-at-intersection-on-a-radar-chart-in-d3-js
