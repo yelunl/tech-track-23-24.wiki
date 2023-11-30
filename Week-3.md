@@ -137,7 +137,7 @@ d3.selectAll('.button2')
         })
 ```
 ### Transitions
-I've learned how to make transitions in D3. With transitions you can make the visualisations change more smoothly whenever the visualisation is being filtered or data being changed. Within the `.join()` there are 3 functions added. **enter**, **update**, **exit**. 
+I've learned how to make transitions in D3 through the guest lecture. With transitions you can make the visualisations change more smoothly whenever the visualisation is being filtered or data being changed. Within the `.join()` there are 3 functions added. **enter**, **update**, **exit**. 
 each of these function determine what happens when data is being entered, updated and exited/removed. 
 ``` javascript
 .join(
