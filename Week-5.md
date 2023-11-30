@@ -28,6 +28,9 @@ I have to make a lot of functions in order for me to make it all work. In short,
 
 While I made this dynamic. I noticed that certain voorziening were very hard to read because of one big value in the dataset. So i made the grid clickable, so it will zoom in a bit more and change the position, scale, and grid labels. 
 
+## Guest lecture
+The guest lecture for today was Daniël Staal from Climate Adaptation Services. Interesting thing about this lecture was the fact that, just like us, he uses a lot of D3 and Svelte combined. He told us about the benefits of using D3 in Svelte, how it makes the code look more readable compared to the 'spaghetti' code when using D3 without Svelte. He showed us a few examples of visualisations he made and of other people. I likes how very interactive they were and had a huge storytelling in the visualisation.
+
 ## Sources
 [developer.mozilla.org - input element](https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement/input_event)
 
